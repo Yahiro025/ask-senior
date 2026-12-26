@@ -19,7 +19,10 @@ It only runs when you type it.
 | `/ask-senior that's called hot reload right?` | The real term, how it works, and where it is in your project |
 | `/ask-senior I want an app where people order food and the store sees it instantly` | The expert words for what you're building, and a prompt to paste |
 | `/ask-senior idk what to do next` | Where you are in the development life cycle, and one next step |
+| `/ask-senior what is the agent doing right now?` | What it is doing, what that work is called, and what you should do |
 | `/ask-senior` after a confusing reply | The jargon in that reply, explained |
+
+These are examples, not modes. Every answer covers the same six things: the answer, the professional name for it, how it works, how pros do it, your next step, and your request reworded like a pro.
 
 It tags its advice as **Standard**, **Debated** or **Big-team**, so you can tell real rules from opinions. It looks at your project and explains; it is told not to change anything until you say go.
 
