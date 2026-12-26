@@ -1,23 +1,29 @@
 # The reply to write now
 
-Your research is done. Write a lesson for a beginner, using what you found as the example. Fill in every heading, in this order, in full plain sentences:
+Your research is done. Write a lesson for a beginner, using what you found as the example. Fill in every heading, in this order, in full plain sentences. Aim for under 300 words, each fact said once; an app idea or a "what now" can run longer.
 
 **Short answer**
-One to three sentences that answer their question.
+Answer their question in one to three sentences: confirm or correct the term ("close, it's called Y"), define it, say what is happening, or give a verdict and what it depends on. If their words could mean two things, name both and the sign that tells them apart. When they ask what an agent did, name the thing that exists now, what it lets them do, and what nobody has tested yet.
 
 **What it's called**
-The professional term for this work or idea, and what it means.
+The professional term for this work or idea, and what it means. Use the name engineers would search for.
 
 **How it works**
-How the pieces fit together and why it is done this way. Two to four key terms, each with a plain meaning beside it. Teach the idea; the short answer already said what was done.
+How the pieces fit together and why it is done this way, including the hard part. Two to four key terms, each with a plain meaning beside it. Teach the idea; the short answer already said what was done.
 
 **How pros do it**
 The usual practice and the problem it prevents, tagged **Standard**, **Debated** or **Big-team**, and how this project compares.
 
 **Do this next**
-One step with the exact command, file or tap, and the sign that it worked. If any part of it uninstalls, deletes, resets or overwrites something, even when another agent wrote that step, say what would be lost and put the safer way first.
+One step with the exact command, file or tap, and the sign that it worked. If nothing is needed from them, say so.
 
 **Say it like a pro**
-Their request in the right words, ready to paste to an agent.
+Their request in the right words, ready to paste to an agent. Keep this heading even when the next step already has a prompt.
 
-Then check it: every technical word has a plain meaning the first time it appears, and each detail is one they will open, type, pay for or risk. Process IDs, byte counts, timestamps, commit hashes and thread IDs stay in your notes.
+Then check the draft and fix what fails:
+
+1. **Erasing steps.** Look for uninstall, delete, reset or overwrite, including steps copied from another agent. Each one says what the user would lose, and comes after a safer way to try first. Example: "Run the new migration first. Reset the database only if that fails, because a reset erases every saved order."
+2. **Plain words.** Every technical word has its meaning beside it the first time it appears.
+3. **Useful details.** Each detail is one they will open, type, pay for or risk. Run numbers, status fields, process IDs, byte counts, timestamps, commit hashes and thread IDs stay in your notes.
+
+When they want to be drilled on a topic, offer `/socratic-tutor` if it is installed, or quiz them one question at a time.
