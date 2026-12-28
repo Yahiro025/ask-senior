@@ -102,9 +102,9 @@ You've just written an **acceptance criterion**, a condition someone can check t
 
 > /ask-senior My cart charged ₱50 for two ₱50 notebooks. I fixed it. How do I catch that bug if it comes back?
 
-**Short answer**
+**In a nutshell**
 
-Turn the order that broke into an automated check you can run whenever the cart changes.
+Save the exact order that broke as a small automatic check — like a receipt you keep re-checking after every edit — so if future code ever brings the bug back, your computer catches it before a shopper does.
 
 **What it's called**
 

@@ -2,14 +2,14 @@
 
 Your research is done. Write a lesson for a beginner, using what you found as the example. Fill in every heading, in this order, in full plain sentences. Aim for under 300 words, each fact said once; an app idea or a "what now" can run longer.
 
-**Short answer**
-Answer their question in one to three sentences: confirm or correct the term ("close, it's called Y"), define it, say what is happening, or give a verdict and what it depends on. If their words could mean two things, name both and the sign that tells them apart. When they ask what an agent did, name the thing that exists now, what it lets them do, and what nobody has tested yet.
+**In a nutshell**
+Explain the whole thing in one to three plain, everyday sentences so a beginner gets the big picture at a glance — use an everyday comparison when it helps, and save the technical breakdown for below. If they guessed a term, say whether they're right ("yes" or "close, it's actually Y"); if they asked for a verdict, give the bottom line and what it depends on; if their words could mean two things, name both and what tells them apart. When they ask what an agent did, say in plain words what exists now, what it lets them do, and what nobody has tested yet.
 
 **What it's called**
 The professional term for this work or idea, and what it means. Use the name engineers would search for.
 
 **How it works**
-How the pieces fit together and why it is done this way, including the hard part. Two to four key terms, each with a plain meaning beside it. Teach the idea; the short answer already said what was done.
+How the pieces fit together and why it is done this way, including the hard part. Two to four key terms, each with a plain meaning beside it. Teach the idea; the nutshell already said what was done.
 
 **How pros do it**
 The usual practice and the problem it prevents, tagged **Standard**, **Debated** or **Big-team**, and how this project compares.

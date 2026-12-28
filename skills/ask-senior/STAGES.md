@@ -1,6 +1,6 @@
 # Find their stage and the next step
 
-This fills **Short answer**, **How pros do it** and **Do this next** in the reply. Look for evidence before naming a stage: the conversation, `git status` and recent commits, README or spec, scripts, tests, CI and deploy config. When signs disagree, trust git history and what is deployed over checklists, and say what disagreed. If the last feature is live and healthy, the next step is planning the next one, or stopping. With no project and no context, ask one question: what are you building, and what did you do last?
+This fills **In a nutshell**, **How pros do it** and **Do this next** in the reply. Look for evidence before naming a stage: the conversation, `git status` and recent commits, README or spec, scripts, tests, CI and deploy config. When signs disagree, trust git history and what is deployed over checklists, and say what disagreed. If the last feature is live and healthy, the next step is planning the next one, or stopping. With no project and no context, ask one question: what are you building, and what did you do last?
 
 Name the stage and the evidence for it, what pros do at this point and why, one step small enough to start now, and in one line what comes after it.
 
